@@ -6,7 +6,9 @@ This wiki contains all the documentation required to use the c-matrix library an
 
 ## Table of contents:
 [The cmatrix class](#the-cmatrix-class)
-* [Protected data](#protecteddata)
+* [Protected data](#protected-data)
+* [Public functions](#public-functions)
+* [Operator overrides](#operator-overrides)
 
 ## The cmatrix class:
 The cmatrix class is defined in cmatrix.h with implementation in cmatrix.cpp. It is structured as follows:
