@@ -5,6 +5,8 @@ If you're looking at this, then I assume that you have decided to use the c-matr
 This wiki contains all the documentation required to use the c-matrix library and is split up into multiple parts. Please see the table of contents below to find what you're looking for.
 
 ## Table of contents:
+[The cmatrix class](#the-cmatrix-class)
+* [Protected data](#protecteddata)
 
 ## The cmatrix class:
 The cmatrix class is defined in cmatrix.h with implementation in cmatrix.cpp. It is structured as follows:
