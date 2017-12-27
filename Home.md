@@ -21,7 +21,7 @@ The cmatrix class is defined in cmatrix.h with implementation in cmatrix.cpp. It
 * `num_cols()` - A function that returns the number of columns as an int
 * `print()` - A void function that prints out the vector vals
 * `get_row(int i)` - A function that returns a vector containing the elements in row `i` of the matrix
-* `dot(vector x, vector y)` - A function that dots two vectors and returns a single value of type T
+* `dot(vector<T> x, vector<T> y)` - A function that dots two vectors and returns a single value of type T
 #### Operator overrides:
 * Addition - The addition of two cmatrix objects (must be of the same size)
 * Subtraction - The subtraction of two cmatrix objects (must be of the same size)
